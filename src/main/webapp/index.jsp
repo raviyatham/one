@@ -102,7 +102,7 @@
             padding: 12px 28px;
             border-radius: 999px;
             font-weight: 600;
-            font-size: 15px;
+            font-size: 16px;
             transition: var(--transition);
             border: 2px solid transparent;
         }
