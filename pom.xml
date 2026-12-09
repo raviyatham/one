@@ -36,21 +36,22 @@
 
     <repositories>
              <repository>
-                    <id>flm-feed</id>
-                    <url>https://pkgs.dev.azure.com/afsanabegummd00/MyFirstProject/_packaging/flm-feed/maven/v1</url>
-                    <releases>
-                      <enabled>true</enabled>
-                      </releases>
-                      <snapshots>
-                               <enabled>true</enabled>
-                      </snapshots>
+                    <repository>
+                        <id>flm-feed</id>
+                        <url>https://pkgs.dev.azure.com/raviyatham67/Project-4/_packaging/flm-feed/maven/v1</url>
+                        <releases>
+                           <enabled>true</enabled>
+                        </releases>
+                        <snapshots>
+                                <enabled>true</enabled>
+                        </snapshots>
               </repository>
     </repositories>
 
     <distributionManagement>
-            <repository>
+           <repository>
   <id>flm-feed</id>
-  <url>https://pkgs.dev.azure.com/afsanabegummd00/MyFirstProject/_packaging/flm-feed/maven/v1</url>
+  <url>https://pkgs.dev.azure.com/raviyatham67/Project-4/_packaging/flm-feed/maven/v1</url>
   <releases>
     <enabled>true</enabled>
   </releases>
